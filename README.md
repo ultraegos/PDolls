@@ -115,4 +115,4 @@ original game's data. Share your edited files from `source/text` instead.
 This project is not affiliated with or endorsed by the owners of the game.
 The patch contains English text, small code changes and redrawn labels.
 
-Free to modify and share, not for sale.
+Free to modify and share.
