@@ -1,0 +1,5 @@
+source/work/
+source/review.csv
+__pycache__/
+*.bin
+*.cue
